@@ -1,0 +1,21 @@
+# Environment & Secrets
+.env
+**/.env
+*.env.local
+
+# Python Cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Vector Store & Local Data
+data/
+**/data/
+*.index
+
+# OS Files
+.DS_Store
+Thumbs.db
